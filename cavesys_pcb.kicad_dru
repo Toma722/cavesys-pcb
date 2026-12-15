@@ -1,0 +1,13 @@
+(version 1)
+
+# Partea izolata (12 V si RS485, dupa DFR0845) trebuie sa stea la cel putin 2 mm
+# de tot ce tine de partea de 3,3 V (ESP32, WIZ850io, DS3231, FRAM).
+(rule "izolare_2mm"
+  (constraint clearance (min 2mm))
+  (condition "(A.NetName == '+12V' || A.NetName == '/GND_12V' || A.NetName == '/12V_ISO' || A.NetName == '/GND_ISO' || A.NetName == '/RS485_A' || A.NetName == '/RS485_B') && !(B.NetName == '+12V' || B.NetName == '/GND_12V' || B.NetName == '/12V_ISO' || B.NetName == '/GND_ISO' || B.NetName == '/RS485_A' || B.NetName == '/RS485_B') && B.Type != 'Footprint'"))
+
+# Reguli minime pentru fabricare (min_025)
+(rule "clearance_min_025"
+  (constraint clearance (min 0.25mm)))
+(rule "track_min_025"
+  (constraint track_width (min 0.25mm)))

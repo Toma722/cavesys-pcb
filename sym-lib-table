@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "cavesys")(type "KiCad")(uri "${KIPRJMOD}/cavesys.kicad_sym")(options "")(descr "CaveSys project symbols"))
+)
